@@ -9,6 +9,12 @@ python 버전, git clone 방법은 모두 동일하지만, git branch가 다르�
 
 ## 차이점
 
+branch를 바꾼이유는 예제코드가 해당 branch에만 있기 때문이다.
+
+현재 2025.10.11 기준으로 가장 최신 lerobot 버전에는 실행하려는 train.py 예제가 없다고 한다.
+
+한주 한주 빠르게 코드가 개선되고 있지만 버전 충돌문제가 매우 많다고 한다.
+
 ```
 git checkout 3c0a209 
 ```
@@ -21,7 +27,7 @@ pip install -e '.[pusht]'
 
 ## 예제 코드
 
-branch를 바꾼이유는 예제코드가 해당 branch에만 있기 때문이다.
+
 
 다음 명령어로 실행한다.
 
