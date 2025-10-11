@@ -1,11 +1,18 @@
 
 가장 맨 처음 수행한 예제 [README](https://github.com/Yesol-sally/lerobot/blob/main/README.md) 와 다르게 이번 예제에서는 pusht를 설치한다음 실행해보려고 한다.
 
+diffusion model 학습예제를 실행하였고,
+
+참고한 사이트는 다음과 같다. 
+
+https://huggingface.co/lerobot/diffusion_pusht
+
 ## 설치 방법
 
 설치과정은 [README](https://github.com/Yesol-sally/lerobot/blob/main/README.md) 링크의 설치과정과 동일하다.
 
 python 버전, git clone 방법은 모두 동일하지만, git branch가 다르고, lerobot 설치 시 pusht를 설치해야 한다.
+
 
 ## 차이점
 
